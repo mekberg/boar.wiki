@@ -21,7 +21,7 @@ Boar is written in Python and tested on Windows and Linux. The Windows installer
 First, download boar from the [downloads page](http://code.google.com/p/boar/downloads/list). If you have the Mercurial installed, you can get the most recent version directly from the [boar source repository](http://code.google.com/p/boar/source/checkout). Then the [quickstart guide](http://code.google.com/p/boar/wiki/Quickstart) and the [command reference](http://code.google.com/p/boar/wiki/CommandReference) should get you going. You might also want to check out the [FAQ](FAQ.md).
 
 ## Contact and contributions ##
-More questions, or ready to help out? Check out the [boar discussion group](https://groups.google.com/forum/#!forum/boarvcs). Patches and suggestions are more than welcome. You can also reach the author directly at ekberg@gmail.com. The permanent address of this project is http://www.boarvcs.org, although it just redirects to the google project page currently.
+More questions, or ready to help out? Check out the [boar discussion group](https://groups.google.com/forum/#!forum/boarvcs). Patches and suggestions are more than welcome. You can also reach the author directly at ekberg@gmail.com. The permanent address of this project is http://www.boarvcs.org
 
 Boar is free software, but if you feel like donating a small sum, you are very welcome. Just use the paypal donate button below.
 
