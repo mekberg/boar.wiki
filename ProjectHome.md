@@ -1,7 +1,3 @@
-## Boar on the move! ##
-
-As you might know, Google has decided to shut down Google Code, our hosting service. Therefore, the Boar project will be relocated to another code hosting provider. Until then, remember that you will always be able to find Boar through the permanent address http://www.boarvcs.org/ (currently only a redirect to this site)
-
 ## What is this thing? ##
 Boar aims to be the perfect way to make sure your most important digital information, like pictures, movies and documents, are stored safely.
 
